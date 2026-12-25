@@ -41,13 +41,15 @@ So I don't type most of the code I ship any more. I specify it, supervise it, an
 
 The systems worth building have the same shape as the workflow: **assume the model will be wrong, and design for the moment it is.**
 
-**UpRank** &nbsp;`current work` &nbsp;`private` — local-SEO and lead-management platform, **~2,280 commits over six months**, ~30 scheduled jobs in production. The generated-content pipeline validates before publishing, feeds the rejection reason back into the retry, holds anything still failing for a person instead of shipping it, and reconciles daily against what actually happened.
+**Lock Jaw** &nbsp;`private` - the AI chat on the [online store](https://www.lockjawladdergrip.com.au) of an Australian ladder safety brand. It answers only from a checked fact sheet, code checks every message before the model and every reply before the shopper, and anything it cannot answer goes to a person. I also built the CRM their staff use, and built and tested automatic replies to Facebook and Instagram comments where the AI can only pick from replies Lock Jaw approved.
 
-**[rag-coach](https://github.com/kyokosawada/rag-coach)** — retrieval-grounded assistant that **refuses questions outside its corpus** rather than guessing. The refusal is the feature: an assistant that answers everything is indistinguishable from one that answers nothing correctly, and that failure is silent.
+**UpRank** &nbsp;`private` - lead and client platform for Australian trades businesses. I was the main developer. The generated-content pipeline validates before publishing, feeds the rejection reason back into the retry, holds anything still failing for a person instead of shipping it, and reconciles against what actually happened.
 
-**[gemini-slack-assistant](https://github.com/kyokosawada/gemini-slack-assistant)** — an agent that reasons over a request and then *acts*, against Gmail and Calendar from Slack, over a live connection rather than polling.
+**Maxim** &nbsp;`TestFlight` - an iPhone app in Swift that recognises trading cards with the camera, without a connection. When it cannot read the grade on a graded card, it asks instead of guessing.
 
-**[lead-approval-bot](https://github.com/kyokosawada/lead-approval-bot)** — an inbound lead becomes an Approve / Deny card in Slack; the decision sends the reply email. One tap, because the person deciding is on their phone.
+**Exist Software Labs** &nbsp;`2025` - enterprise systems in Spring Boot and Angular, including casino cash-float management with role-based access enforced on the server and a complete audit trail.
+
+**[Mystica](https://github.com/kyokosawada/Mystica)** &nbsp;`Android` - a tarot and palm reading app in Kotlin and Jetpack Compose, with every AI call kept on the server.
 
 ## What I don't think
 
@@ -57,7 +59,7 @@ That this makes engineers unnecessary, or that any of it is close to unattended.
 
 <div align="center">
 
-**Also shipped** &nbsp;
+**Also worked with** &nbsp;
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
 <img src="https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
 <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
